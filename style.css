@@ -1,0 +1,64 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #121212;
+    color: white;
+}
+
+h1{
+    margin-bottom: 20px;
+    font-size: 3em;
+}
+
+
+/*contenedor del teclado*/
+
+.teclado{
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px  rgba(0, 0, 0, 0.3);
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.row{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+.key{
+  color: white;
+  background-color: #333 ;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  transition: background 0.3s;
+}
+
+.key:hover{
+    background: #444
+}
+
+.special{
+    background: #555;
+}
+
+.special:hover{
+    background: #666;
+}
+
+.space{
+    flex: 1; /* hace que la tecla ocupe todo el espacio*/
+    padding: 10 80px;
+    background: #444;
+}
